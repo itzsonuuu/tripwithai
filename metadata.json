@@ -1,0 +1,7 @@
+{
+  "name": "Fact-Based Trip Planner",
+  "description": "A precise AI-powered trip planning system that uses rule-based cost engines to ensure data integrity and budget accuracy, combined with an AI narrative layer for human-style itineraries.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
